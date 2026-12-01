@@ -1,0 +1,5 @@
+/* Sunnyrow Acres — page chrome only. The game itself is drawn on the canvas. */
+html, body { margin: 0; padding: 0; background: #2e4a2f; }
+#wrap { display: flex; flex-direction: column; align-items: center; min-height: 100vh; }
+#game { display: block; background: #8ec06a; cursor: none; max-width: 100vw; max-height: 100vh; }
+#fallback { color: #e8f3d8; font: 14px/1.5 system-ui, sans-serif; max-width: 640px; text-align: center; margin: 12px; }
